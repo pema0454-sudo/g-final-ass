@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Report Waste — GPS Fohor</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌿</text></svg>" />
+<link rel="stylesheet" href="css/style.css" />
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body>
+
+<div class="app-shell">
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="brand"><span class="brand-badge">🌿</span> GPS Fohor</a>
+      <button class="hamburger" aria-label="Menu">☰</button>
+      <div class="nav-links">
+        <a class="nav-link" href="dashboard.html">Dashboard</a>
+        <a class="nav-link active" href="report.html">Report Waste</a>
+        <a class="nav-link" href="leaderboard.html">Leaderboard</a>
+      </div>
+      <div class="nav-actions">
+        <span class="nav-points" data-nav-points></span>
+        <button class="btn btn-secondary btn-sm" data-signout>Sign Out</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="app-main">
+    <div class="section-head" style="text-align:left;max-width:none;margin-bottom:24px;">
+      <span class="tag">Step it up 🚛</span>
+      <h2 style="margin:0;">Report Roadside Waste</h2>
+      <p style="margin:6px 0 0;">Add a photo and pin the exact spot — the cleaning team gets notified instantly.</p>
+    </div>
+
+    <form id="reportForm" class="report-layout">
+      <div>
+        <div class="panel">
+          <div class="panel-head"><h3>1. Photo</h3></div>
+          <div class="dropzone" id="dropzone">
+            <div class="dz-icon">📷</div>
+            <p style="margin:0;font-weight:700;">Tap to take/upload a photo</p>
+            <p class="field-hint" style="margin:4px 0 0;">JPG, PNG or WEBP · up to 6MB</p>
+            <input type="file" id="photoInput" accept="image/jpeg,image/png,image/webp" capture="environment" required />
+          </div>
+          <img id="photoPreview" alt="Preview" />
+        </div>
+
+        <div class="panel">
+          <div class="panel-head"><h3>2. Details</h3></div>
+          <div class="field">
+            <label for="municipalitySelect">Municipality</label>
+            <select id="municipalitySelect" required>
+              <option value="">Select municipality…</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="wardSelect">Ward</label>
+            <select id="wardSelect"><option value="">Select ward…</option></select>
+          </div>
+          <div class="field">
+            <label>Urgency</label>
+            <div class="urgency-select">
+              <label><input type="radio" name="urgency" value="low" /><span class="urgency-chip">🟢 Low</span></label>
+              <label><input type="radio" name="urgency" value="medium" checked /><span class="urgency-chip">🟡 Medium</span></label>
+              <label><input type="radio" name="urgency" value="high" /><span class="urgency-chip">🔴 High</span></label>
+            </div>
+          </div>
+          <div class="field">
+            <label for="descriptionInput">Description (optional)</label>
+            <textarea id="descriptionInput" rows="3" maxlength="500" placeholder="E.g. Large pile near the bus stop, blocking the footpath…"></textarea>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="panel">
+          <div class="panel-head"><h3>3. Location</h3></div>
+          <button type="button" class="btn btn-secondary btn-block" id="locateBtn" style="margin-bottom:12px;">📍 Use My Current Location</button>
+          <div id="map"></div>
+          <p class="map-help" id="coordsLabel">Tap the map (bounded to Nepal) to drop a pin, or use your current location.</p>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block" id="submitBtn" disabled>🚛 Submit Report</button>
+      </div>
+    </form>
+  </main>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="js/api.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/report.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>GPS Fohor — Report Waste, Earn Credit, Clean Nepal</title>
+<meta name="description" content="Citizens report roadside waste with a photo and GPS pin; the cleaning team dispatches a truck; everyone earns credit for a cleaner Nepal." />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌿</text></svg>" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="navbar-inner">
+    <a href="index.html" class="brand"><span class="brand-badge">🌿</span> GPS Fohor</a>
+    <button class="hamburger" aria-label="Menu">☰</button>
+    <div class="nav-links">
+      <a class="nav-link" href="index.html#how">How It Works</a>
+      <a class="nav-link" href="index.html#features">Features</a>
+      <a class="nav-link" href="leaderboard.html">Leaderboard</a>
+    </div>
+    <div class="nav-actions">
+      <span data-nav-guest>
+        <a class="btn btn-secondary btn-sm" href="login.html">Log In</a>
+        <a class="btn btn-primary btn-sm" href="signup.html">Get Started</a>
+      </span>
+      <span data-nav-user style="display:none;align-items:center;gap:10px;">
+        <span class="nav-points" data-nav-points></span>
+        <a class="btn btn-secondary btn-sm" href="dashboard.html">Dashboard</a>
+      </span>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+  <div class="hero-content">
+    <span class="eyebrow">🇳🇵 Built for the streets of Nepal</span>
+    <h1>Spot waste. Snap a photo.<br><span>Get it cleaned — earn credit.</span></h1>
+    <p class="lead">GPS Fohor connects citizens with the local waste cleaning team. Report roadside waste with your phone's GPS, a truck gets dispatched, and you earn points for every contribution.</p>
+    <div class="hero-ctas">
+      <a href="signup.html" class="btn btn-primary">🚛 Report Waste Now</a>
+      <a href="#how" class="btn btn-secondary">See How It Works</a>
+    </div>
+  </div>
+  <div class="hero-stats">
+    <div class="hero-stat"><div class="num" data-count="reports">0</div><div class="label">Reports Filed</div></div>
+    <div class="hero-stat"><div class="num" data-count="cleaned">0</div><div class="label">Sites Cleaned</div></div>
+    <div class="hero-stat"><div class="num" data-count="citizens">0</div><div class="label">Active Citizens</div></div>
+    <div class="hero-stat"><div class="num" data-count="wards">0</div><div class="label">Wards Covered</div></div>
+  </div>
+</header>
+
+<section class="section" id="how">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="tag">Simple by design</span>
+      <h2>From roadside mess to reward in 3 steps</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><h3>Snap & Pin</h3><p>Take a photo of waste on the road and drop a GPS pin — or let us auto-detect your location on the Nepal map.</p></div>
+      <div class="step reveal"><h3>Team Notified</h3><p>The local waste cleaning team gets an instant notification and dispatches a truck to the exact spot.</p></div>
+      <div class="step reveal"><h3>Earn Credit</h3><p>Once it's cleaned, you earn bonus points, climb the leaderboard, and unlock Bronze → Platinum Cleaner badges.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="features" style="background:#fff;">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="tag">Everything you need</span>
+      <h2>Built for citizens and cleaning crews alike</h2>
+    </div>
+    <div class="grid-3">
+      <div class="tilt-card reveal"><div class="icon">📸</div><h3>Photo Reporting</h3><p>Capture waste directly from your camera with instant preview and drag-and-drop upload.</p></div>
+      <div class="tilt-card reveal"><div class="icon">🗺️</div><h3>Live Nepal Map</h3><p>Every report is pinned on an interactive map of Nepal, filterable by ward and status.</p></div>
+      <div class="tilt-card reveal"><div class="icon">🚛</div><h3>Truck Dispatch</h3><p>The cleaning team assigns a truck and tracks jobs from pending to cleaned in real time.</p></div>
+      <div class="tilt-card reveal"><div class="icon">🏅</div><h3>Points & Badges</h3><p>Earn points for every report, plus bonus points when the site is confirmed cleaned.</p></div>
+      <div class="tilt-card reveal"><div class="icon">📊</div><h3>Statistics Dashboard</h3><p>The team gets ward-by-ward analytics, urgency breakdowns and daily trend charts.</p></div>
+      <div class="tilt-card reveal"><div class="icon">🔒</div><h3>Secure by Default</h3><p>Encrypted passwords, signed sessions, and rate-limited APIs keep every account safe.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container reveal" style="text-align:center;">
+    <h2>Ready to clean up your neighborhood?</h2>
+    <p style="max-width:480px;margin:0 auto 26px;">Join citizens across Kathmandu, Pokhara, Biratnagar and beyond making Nepal cleaner, one report at a time.</p>
+    <a href="signup.html" class="btn btn-primary">Create Your Free Account</a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="brand"><span class="brand-badge">🌿</span> GPS Fohor</div>
+  <p style="color:rgba(255,255,255,0.55);">Community waste reporting &amp; cleanup tracking for Nepal.</p>
+</footer>
+
+<script src="js/api.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/landing.js"></script>
+</body>
+</html>

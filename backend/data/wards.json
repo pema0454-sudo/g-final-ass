@@ -1,0 +1,17 @@
+{
+  "note": "Representative subset of major Nepali municipalities for demo/MVP use. Extend with the full 753 local-level dataset from the Election Commission / local government GIS portal for production.",
+  "municipalities": [
+    { "name": "Kathmandu Metropolitan City", "province": "Bagmati", "district": "Kathmandu", "wardCount": 32, "center": [27.7172, 85.3240] },
+    { "name": "Lalitpur Metropolitan City", "province": "Bagmati", "district": "Lalitpur", "wardCount": 29, "center": [27.6644, 85.3188] },
+    { "name": "Bhaktapur Municipality", "province": "Bagmati", "district": "Bhaktapur", "wardCount": 10, "center": [27.6710, 85.4298] },
+    { "name": "Pokhara Metropolitan City", "province": "Gandaki", "district": "Kaski", "wardCount": 33, "center": [28.2096, 83.9856] },
+    { "name": "Biratnagar Metropolitan City", "province": "Koshi", "district": "Morang", "wardCount": 19, "center": [26.4525, 87.2718] },
+    { "name": "Birgunj Metropolitan City", "province": "Madhesh", "district": "Parsa", "wardCount": 32, "center": [27.0104, 84.8821] },
+    { "name": "Dharan Sub-Metropolitan City", "province": "Koshi", "district": "Sunsari", "wardCount": 20, "center": [26.8065, 87.2846] },
+    { "name": "Butwal Sub-Metropolitan City", "province": "Lumbini", "district": "Rupandehi", "wardCount": 19, "center": [27.7000, 83.4486] },
+    { "name": "Hetauda Sub-Metropolitan City", "province": "Bagmati", "district": "Makwanpur", "wardCount": 19, "center": [27.4287, 85.0322] },
+    { "name": "Nepalgunj Sub-Metropolitan City", "province": "Lumbini", "district": "Banke", "wardCount": 25, "center": [28.0500, 81.6167] },
+    { "name": "Dhangadhi Sub-Metropolitan City", "province": "Sudurpashchim", "district": "Kailali", "wardCount": 19, "center": [28.6939, 80.5772] },
+    { "name": "Itahari Sub-Metropolitan City", "province": "Koshi", "district": "Sunsari", "wardCount": 20, "center": [26.6650, 87.2718] }
+  ]
+}

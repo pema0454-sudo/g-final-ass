@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Leaderboard — GPS Fohor</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌿</text></svg>" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<div class="app-shell">
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="brand"><span class="brand-badge">🌿</span> GPS Fohor</a>
+      <button class="hamburger" aria-label="Menu">☰</button>
+      <div class="nav-links">
+        <span data-nav-user style="display:none;"><a class="nav-link" href="dashboard.html">Dashboard</a></span>
+        <span data-nav-user style="display:none;"><a class="nav-link" href="report.html">Report Waste</a></span>
+        <a class="nav-link active" href="leaderboard.html">Leaderboard</a>
+      </div>
+      <div class="nav-actions">
+        <span data-nav-user style="display:none;align-items:center;gap:10px;">
+          <span class="nav-points" data-nav-points></span>
+          <button class="btn btn-secondary btn-sm" data-signout>Sign Out</button>
+        </span>
+      </div>
+    </div>
+  </nav>
+
+  <main class="app-main">
+    <div class="section-head reveal visible" style="margin-bottom:36px;">
+      <span class="tag">Community credit 🏅</span>
+      <h2>Top Waste-Fighting Citizens</h2>
+      <p>Every report earns points. Every cleanup confirmation earns bonus points. Here's who's leading the cleanup of Nepal.</p>
+    </div>
+
+    <div class="podium" id="podium"></div>
+
+    <div class="panel">
+      <div id="leaderList"></div>
+    </div>
+  </main>
+</div>
+
+<script src="js/api.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/leaderboard.js"></script>
+</body>
+</html>

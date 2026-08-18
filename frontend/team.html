@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Team Dashboard — GPS Fohor</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌿</text></svg>" />
+<link rel="stylesheet" href="css/style.css" />
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body>
+
+<div class="app-shell">
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="brand"><span class="brand-badge">🌿</span> GPS Fohor <span style="font-size:0.7rem;background:var(--nepal-blue);color:#fff;padding:2px 8px;border-radius:999px;margin-left:6px;">TEAM</span></a>
+      <button class="hamburger" aria-label="Menu">☰</button>
+      <div class="nav-links">
+        <a class="nav-link active" href="team.html">Team Dashboard</a>
+        <a class="nav-link" href="leaderboard.html">Leaderboard</a>
+      </div>
+      <div class="nav-actions">
+        <button class="btn btn-secondary btn-sm" data-signout>Sign Out</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="app-main">
+    <div class="welcome-banner reveal visible">
+      <div>
+        <h2>Waste Cleaning Team Control Center 🚛</h2>
+        <p>Live view of every citizen report across Nepal — dispatch trucks and track cleanup.</p>
+      </div>
+    </div>
+
+    <div class="stat-cards">
+      <div class="stat-card"><div class="num" id="statTotal">–</div><div class="lbl">Total Reports</div></div>
+      <div class="stat-card pending"><div class="num" id="statPending">–</div><div class="lbl">Pending</div></div>
+      <div class="stat-card"><div class="num" id="statProgress">–</div><div class="lbl">In Progress</div></div>
+      <div class="stat-card cleaned"><div class="num" id="statCleaned">–</div><div class="lbl">Cleaned</div></div>
+    </div>
+
+    <div class="team-layout">
+      <div>
+        <div class="panel">
+          <div class="panel-head"><h3>🗺️ Nepal-wide Report Map</h3></div>
+          <div id="teamMap" style="height:460px;"></div>
+        </div>
+        <div class="panel">
+          <div class="panel-head"><h3>📊 Reports by Ward</h3></div>
+          <div id="wardChart"></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h3>🧾 Triage Queue</h3></div>
+        <div class="filter-tabs">
+          <button class="filter-tab active" data-filter="active">Active</button>
+          <button class="filter-tab" data-filter="pending">Pending</button>
+          <button class="filter-tab" data-filter="assigned">Assigned</button>
+          <button class="filter-tab" data-filter="cleaned">Cleaned</button>
+        </div>
+        <div class="team-queue" id="teamQueue"></div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="js/api.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/team.js"></script>
+</body>
+</html>
